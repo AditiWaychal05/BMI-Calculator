@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Full page */
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+}
+
+/* Main Card */
+
+.container {
+  position: relative;
+  width: 520px;
+  padding: 35px;
+  background: white;
+  border-radius: 22px;
+  box-shadow:0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading */
+
+h1 { 
+  text-align: center;
+  font-size: 32px;
+  color: #222;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-top: 8px;
+  margin-bottom: 30px;
+}
+
+/* Labels */
+
+label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 7px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Inputs */
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+
+}
+
+input:focus,
+select:focus {
+  border-color: #667eea;
+
+  box-shadow:
+    0 0 0 3px rgba(102, 126, 234, 0.15);
+}
+
+
+/* Calculate Button */
+
+.calculateBtn {
+  width: 100%;
+
+  margin-top: 25px;
+
+  padding: 13px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  
+}
+
+.calculateBtn:hover {
+  transform: translateY(-2px);
+
+}
+
+/* Reset Button */
+
+.refreshBtn {
+  position: absolute;
+
+  top: 18px;
+  right: 18px;
+
+  width: 35px;
+  height: 35px;
+
+  border: none;
+  border-radius: 50%;
+  
+  color: #555;
+
+  font-size: 22px;
+
+  cursor: pointer;
+ 
+}
+
+.refreshBtn:hover {
+  background: #667eea;
+
+  color: white;
+
+  transform: rotate(180deg);
+}
+
+/* Result */
+
+.result {
+  margin-top: 25px;
+
+  padding: 22px;
+
+  text-align: center;
+
+  border-radius: 15px;
+
+  background: #f7f8ff;
+}
+
+.resultTitle {
+  
+
+  color: #777;
+
+  font-size: 14px;
+}
+
+.result h2 {
+  margin: 5px 0;
+
+  font-size: 48px;
+
+  color: #333;
+}
+
+.result h3 {
+  margin: 5px 0 10px;
+
+  color: #667eea;
+}
+
+ 
+ 
